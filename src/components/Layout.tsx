@@ -34,7 +34,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div className="flex justify-between items-center">
             <div className="flex items-center space-x-8">
               <Link to="/" className="text-2xl font-black text-white">
-                KidGuard
+                KidMonitor
               </Link>
               
               {/* Mobile Menu Button */}
@@ -115,7 +115,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
-              <h3 className="text-2xl font-black">KidGuard</h3>
+              <h3 className="text-2xl font-black">KidMonitor</h3>
               <p className="text-blue-100 mt-2">Protecting digital futures</p>
             </div>
             <div>
